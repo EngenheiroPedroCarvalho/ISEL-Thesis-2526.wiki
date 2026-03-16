@@ -1,0 +1,4 @@
+1) Conversa com o Prof. Freitas sobre realização de código em que na definição do worklfow adicionou-se um novo campo "internalFunction" e o uso de APIs para realizar-se a dupla confirmação de uma função, exemplo:
+  - Função presente no Function Registry, em teoria deve estar também presente na plataforma FaaS, mas o developer apagou da plataforma, o OmniFlow com recurso às APIs deve atualizar o Function Registry(remover a entrada da função) e devolver uma mensagem a referir que a função deve ser deployed.
+
+2) Na próxima reunião, já é possível demonstrar resultados e testes realizados e possíveis ideias de como vai-se realizar a integração com o QuickFaas.
