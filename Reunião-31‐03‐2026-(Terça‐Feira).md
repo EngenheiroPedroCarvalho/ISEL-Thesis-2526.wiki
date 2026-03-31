@@ -1,0 +1,4 @@
+- Demonstração das novas funcionalidades do OmniFlow
+- Comunicação com o Google Cloud usando APIs
+- Próximo passo realizar a integração com o QuickFaaS.
+- Realizar estudo da melhor forma de passagem de informação entre as duas ferramentas
